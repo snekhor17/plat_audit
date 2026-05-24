@@ -1,0 +1,4 @@
+token,defined_in,used_count,aliases,status,notes
+--radius-md,src/index.css,34,--border-radius-md,alias,alias exists
+--color-bg,src/shared/theme,120,--surface,duplicate,competing names
+--shadow-sm,src/ui-v2.css,22,,active,used by ui-v2

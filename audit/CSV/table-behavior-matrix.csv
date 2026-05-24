@@ -1,0 +1,3 @@
+route,table_component,row_click,keyboard_open,selection,multi_select,select_all,column_resize,column_reorder,column_visibility,persistence,horizontal_scroll,sticky_header,bulk_actions,risk_level,notes
+/candidates,AppDataTable,yes,partial,yes,yes,yes,partial,no,partial,partial,yes,yes,yes,medium,mixed feature flags
+/employees,custom table,yes,no,yes,no,no,no,no,no,no,yes,no,partial,high,non-unified behavior

@@ -1,0 +1,4 @@
+component,file,layer,component_type,direct_deps_count,dependents_count,runtime_used,risk_score,notes
+App,src/app/App.tsx,app,root,12,1,yes,8,Active root
+AppRoutes,src/app/AppRoutes.tsx,app,router,40,1,yes,9,Central route map
+LegacyApp,src/App.jsx,legacy,root,200,0,no,10,Shadow runtime and high complexity

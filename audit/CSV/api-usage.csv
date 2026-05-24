@@ -1,0 +1,4 @@
+endpoint,method,call_sites,adapters,response_shapes,drift_flag,notes
+/api/candidates,GET,many,apiFetch,list+detail variants,yes,shape alias drift likely
+/api/vacancies,GET,many,apiFetch,list variants,yes,multiple normalizers
+/api/auth/me,GET/PATCH,few,apiFetch,user payload,low,relatively stable

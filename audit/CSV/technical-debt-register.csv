@@ -1,0 +1,4 @@
+id,problem,root_cause,severity,scope,owner,target_phase,recommendation,effort,evidence
+TD-001,Dual runtime layers,legacy App.jsx + AppRoutes coexist,P0,global,Frontend Architecture,Phase 1,Decommission legacy runtime,XL,src/App.jsx|src/app/AppRoutes.tsx
+TD-002,Competing CSS SoT,multiple global styles/token roots,P1,global,Design System,Phase 2,Single token source + layering,L,src/index.css|src/ui-v2.css|src/styles/tables.css
+TD-003,Table behavior drift,multiple table abstractions,P1,list pages,Frontend Platform,Phase 3,Converge to AppDataTable,XL,src/shared/ui/table|src/features/*

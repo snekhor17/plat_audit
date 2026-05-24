@@ -1,0 +1,5 @@
+primitive,variant_name,implementation,file,count,runtime_used,contract_violation,notes
+Button,primary,HeroUI,src/shared/ui/buttons,20,yes,no,baseline
+Button,legacy-solid,custom,src/components,13,yes,yes,bypasses HeroUI
+Table,app-data-table,AppDataTable,src/shared/ui/table/AppDataTable.tsx,18,yes,no,target contract
+Table,table-card,custom,src/features/*,11,yes,yes,duplicated patterns

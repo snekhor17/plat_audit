@@ -1,0 +1,8 @@
+file,runtime_used,reachability_type,route_scope,legacy_flag,notes
+src/main.tsx,yes,entrypoint,global,no,Referenced by index.html
+src/app/App.tsx,yes,direct_import,global,no,Imported by main.tsx
+src/app/AppRoutes.tsx,yes,direct_import,global,no,Imported by app/App.tsx
+src/App.jsx,no,shadow_risk,global,yes,Not in active entrypoint chain; large legacy runtime remains
+src/main.jsx,no,orphan,global,yes,Throws deprecated entrypoint error
+src/ui-v2-main.jsx,unknown,shadow_risk,global,yes,Separate ui-v2 runtime entry, not index default
+src/ui-v2/app/App.jsx,unknown,shadow_risk,global,yes,Custom runtime router for ui-v2

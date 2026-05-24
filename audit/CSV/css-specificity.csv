@@ -1,0 +1,121 @@
+selector,file,specificity,contains_important,category,risk_reason
+"#portal-root .modal-card.modal-root.glass-modal-surface.ui-modal-content > .liquid-glass-surface > .liquid-glass-surface__inner",src/styles/overlays.css,1-6-0,no,global,high-specificity-or-important
+"#portal-root .modal-card.modal-root.glass-modal-surface.ui-modal-content > .liquid-glass-surface",src/styles/overlays.css,1-5-0,no,global,high-specificity-or-important
+"#portal-root .modal-card.modal-root.glass-modal-surface.ui-modal-content .liquid-glass-surface__inner",src/styles/overlays.css,1-5-0,no,global,high-specificity-or-important
+"#portal-root .modal-card.modal-root.glass-modal-surface.ui-modal-content",src/styles/overlays.css,1-4-0,no,global,high-specificity-or-important
+"#portal-root [data-overlay-layer]",src/styles/base.css,1-1-0,no,global,high-specificity-or-important
+"#portal-root [data-overlay-layer="dropdown"]",src/styles/base.css,1-1-0,no,global,high-specificity-or-important
+"#portal-root [data-overlay-layer="modal"]",src/styles/base.css,1-1-0,no,global,high-specificity-or-important
+"#portal-root [data-overlay-layer="modal-dropdown"]",src/styles/base.css,1-1-0,no,global,high-specificity-or-important
+"#portal-root [data-overlay-layer="toast"]",src/styles/base.css,1-1-0,no,global,high-specificity-or-important
+"#portal-root [data-overlay-layer="tooltip"]",src/styles/base.css,1-1-0,no,global,high-specificity-or-important
+"#portal-root [data-overlay-layer] > *",src/styles/base.css,1-1-0,no,global,high-specificity-or-important
+"#root.candidate-print-root",src/features/candidates/CandidateResumePrintView.css,1-1-0,no,global,high-specificity-or-important
+"#root.candidate-print-root",src/features/candidates/CandidateResumePrintView.css,1-1-0,no,global,high-specificity-or-important
+"#root",src/ui-v2.css,1-0-0,no,global,high-specificity-or-important
+"#portal-root",src/styles/base.css,1-0-0,no,global,high-specificity-or-important
+"#portal-root > *",src/styles/base.css,1-0-0,no,global,high-specificity-or-important
+"#root",src/features/candidates/CandidateResumePrintView.css,1-0-0,no,global,high-specificity-or-important
+".workspaceWindowShell__sidebarDock > .ws-sidebar-root--collapsed:is(:hover, :focus-within) .ws-sidebar-shell--rail::after",src/styles/layout-shell.css,0-8-0,no,global,high-specificity-or-important
+".ws-sidebar-root:is(:hover, :focus-within) .ws-sidebar-shell::after",src/styles/layout-shell.css,0-7-0,no,global,high-specificity-or-important
+".app-data-table:not(.entity-data-table) .app-data-table__body [role="row"]:last-child",src/styles/tables.css,0-6-0,no,global,high-specificity-or-important
+".app-data-table:not(.entity-data-table) .app-data-table__body [role="row"]:hover",src/styles/tables.css,0-6-0,no,global,high-specificity-or-important
+".app-data-table:not(.entity-data-table) .app-data-table__body [role="row"][data-state="selected"]",src/styles/tables.css,0-6-0,no,global,high-specificity-or-important
+".workspaceWindowShell__sidebarDock > .ws-sidebar-root--collapsed:is(:hover, :focus-within) .ws-sidebar-shell--rail",src/styles/layout-shell.css,0-6-0,no,global,high-specificity-or-important
+":root[data-theme="dark"] .ws-sidebar-toggle.ws-sidebar-rail-item:hover .ws-sidebar-icon-slot",src/styles/layout-shell.css,0-6-0,no,global,high-specificity-or-important
+".funnel-report-grid--edit .react-grid-item > .react-resizable-handle.react-resizable-handle-se::after",src/features/candidates/funnel-report/FunnelReportGrid.css,0-6-0,no,global,high-specificity-or-important
+".funnel-report-grid--edit .react-grid-item > .react-resizable-handle.react-resizable-handle-s::after",src/features/candidates/funnel-report/FunnelReportGrid.css,0-6-0,no,global,high-specificity-or-important
+".funnel-report-grid--edit .react-grid-item:hover > .react-resizable-handle::after",src/features/candidates/funnel-report/FunnelReportGrid.css,0-6-0,no,global,high-specificity-or-important
+".floating-panel button:not([class*="Button"]):not([class*="btn"])",src/styles/overlays.css,0-5-1,no,global,high-specificity-or-important
+".table-container[data-scrollbar="hidden"]::-webkit-scrollbar:horizontal",src/styles/tables.css,0-5-0,no,global,high-specificity-or-important
+".table-container[data-scrollbar="hidden"]::-webkit-scrollbar:vertical",src/styles/tables.css,0-5-0,no,global,high-specificity-or-important
+".app-data-table:not(.entity-data-table) .app-data-table__header [role="columnheader"]",src/styles/tables.css,0-5-0,no,global,high-specificity-or-important
+".app-data-table:not(.entity-data-table) .app-data-table__th:first-child",src/styles/tables.css,0-5-0,no,global,high-specificity-or-important
+".app-data-table:not(.entity-data-table) .app-data-table__th:last-child",src/styles/tables.css,0-5-0,no,global,high-specificity-or-important
+".app-data-table:not(.entity-data-table) .app-data-table__body [role="row"]",src/styles/tables.css,0-5-0,no,global,high-specificity-or-important
+".ui-modal-content:not(:has(.ui-glass-dialog-footer)) .ui-glass-dialog-body",src/styles/overlays.css,0-5-0,no,global,high-specificity-or-important
+".record-overlay--embedded .record-overlay__right-window :is(.grid, .flex)",src/styles/overlays.css,0-5-0,no,global,high-specificity-or-important
+".ws-sidebar-root:is(:hover, :focus-within) .ws-sidebar-shell",src/styles/layout-shell.css,0-5-0,no,global,high-specificity-or-important
+".workspaceWindowShell__sidebarDock > .ws-sidebar-root--collapsed .ws-sidebar-shell--rail::after",src/styles/layout-shell.css,0-5-0,no,global,high-specificity-or-important
+":root[data-theme="dark"] .ws-sidebar-rail-item.is-active .ws-sidebar-icon-slot",src/styles/layout-shell.css,0-5-0,no,global,high-specificity-or-important
+".react-grid-item > .react-resizable-handle:hover::after",src/features/dashboard/DashboardPageGrid.css,0-5-0,no,global,high-specificity-or-important
+".settings-unified-geometry :is(section, article, aside, [role="group"], [data-settings-card="true"])",src/styles/base.css,0-4-2,no,global,high-specificity-or-important
+".table-container::-webkit-scrollbar:horizontal",src/styles/tables.css,0-4-0,no,global,high-specificity-or-important
+".table-container::-webkit-scrollbar:vertical",src/styles/tables.css,0-4-0,no,global,high-specificity-or-important
+".app-data-table:not(.entity-data-table) .app-data-table__thead",src/styles/tables.css,0-4-0,no,global,high-specificity-or-important
+".candidates-table .table__column::after",src/styles/tables.css,0-4-0,no,global,high-specificity-or-important
+".entity-data-table .app-data-table__body [role="row"][data-state="selected"]",src/styles/tables.css,0-4-0,no,global,high-specificity-or-important
+".app-list-page,.app-list-page__header,.app-list-page__toolbar,.app-list-page__body",src/styles/tables.css,0-4-0,no,global,high-specificity-or-important
+".tabs-scroll-arrow:hover:not(:disabled)",src/styles/tabs.css,0-4-0,no,global,high-specificity-or-important
+".tabs-scroll-arrow:active:not(:disabled)",src/styles/tabs.css,0-4-0,no,global,high-specificity-or-important
+".record-overlay--embedded .record-overlay__left-scroll::-webkit-scrollbar",src/styles/overlays.css,0-4-0,no,global,high-specificity-or-important
+".workspaceWindowShell__content::-webkit-scrollbar:vertical",src/styles/layout-shell.css,0-4-0,no,global,high-specificity-or-important
+".workspaceWindowShell__content::-webkit-scrollbar:horizontal",src/styles/layout-shell.css,0-4-0,no,global,high-specificity-or-important
+".app-topbar--workspace-strip .topbar-surface::after",src/styles/layout-shell.css,0-4-0,no,global,high-specificity-or-important
+".app-topbar--workspace-strip .topbar-workspace-brand[data-visible="true"] .topbar-workspace-brand__link",src/styles/layout-shell.css,0-4-0,no,global,high-specificity-or-important
+".app-shell-subbar__row--page > .subbar.app-subbar > .list-toolbar-compact",src/styles/layout-shell.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-page > .flex.items-center.justify-between",src/styles/layout-shell.css,0-4-0,no,global,high-specificity-or-important
+".ws-sidebar-root:is(:hover, :focus-within)",src/styles/layout-shell.css,0-4-0,no,global,high-specificity-or-important
+".workspaceWindowShell__sidebarDock > .ws-sidebar-root--expanded .ws-sidebar-toggle:hover",src/styles/layout-shell.css,0-4-0,no,global,high-specificity-or-important
+".ws-sidebar-group[data-open="true"] > .ws-sidebar-group__header .ws-sidebar-item__chevron",src/styles/layout-shell.css,0-4-0,no,global,high-specificity-or-important
+".ws-sidebar-toggle.ws-sidebar-rail-item:hover .ws-sidebar-icon-slot",src/styles/layout-shell.css,0-4-0,no,global,high-specificity-or-important
+".ws-sidebar-nav-scroll::-webkit-scrollbar-thumb:hover",src/styles/layout-shell.css,0-4-0,no,global,high-specificity-or-important
+".candidate-layout-section :where(.sectionTitle, .candidate-section-title)",src/styles/entity-presentation.css,0-4-0,no,global,high-specificity-or-important
+".task-filters-panel .ui-date-control.task-filters-panel__embedded-control:focus-visible",src/features/tasks/TasksPage.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-grid-container:not(.dashboard-grid-container--edit) .react-grid-item",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-grid-container:not(.dashboard-grid-container--edit) .react-resizable-handle",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".react-grid-item > .react-resizable-handle::after",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-widget:not(.dashboard-widget--edit) .dashboard-widget__drag-handle",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-grid-container--edit .react-grid-item:nth-child(1) .dashboard-widget--edit",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-grid-container--edit .react-grid-item:nth-child(2) .dashboard-widget--edit",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-grid-container--edit .react-grid-item:nth-child(3) .dashboard-widget--edit",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-grid-container--edit .react-grid-item:nth-child(4) .dashboard-widget--edit",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-grid-container--edit .react-grid-item:nth-child(5) .dashboard-widget--edit",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-grid-container--edit .react-grid-item:nth-child(6) .dashboard-widget--edit",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-grid-container--edit .react-grid-item:nth-child(7) .dashboard-widget--edit",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-grid-container--edit .react-grid-item:nth-child(8) .dashboard-widget--edit",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-grid-container--edit .react-grid-item:nth-child(9) .dashboard-widget--edit",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".dashboard-grid-container--edit .react-grid-item:nth-child(10) .dashboard-widget--edit",src/features/dashboard/DashboardPageGrid.css,0-4-0,no,global,high-specificity-or-important
+".vacancy-scroll::-webkit-scrollbar-thumb:hover",src/features/vacancies/VacancyModal.css,0-4-0,no,global,high-specificity-or-important
+".public-vacancy-action-btn--question:hover:not(:disabled)",src/features/candidates/PublicCandidateVacancyPage.css,0-4-0,no,global,high-specificity-or-important
+".public-vacancy-action-btn--question:active:not(:disabled)",src/features/candidates/PublicCandidateVacancyPage.css,0-4-0,no,global,high-specificity-or-important
+".public-vacancy-action-btn--respond:hover:not(:disabled)",src/features/candidates/PublicCandidateVacancyPage.css,0-4-0,no,global,high-specificity-or-important
+".public-vacancy-action-btn--respond:active:not(:disabled)",src/features/candidates/PublicCandidateVacancyPage.css,0-4-0,no,global,high-specificity-or-important
+".enps-dashboard-grid .react-resizable-handle::after",src/features/enps/EnpsDashboardGrid.css,0-4-0,no,global,high-specificity-or-important
+".funnel-report-grid:not(.funnel-report-grid--edit) .react-resizable-handle",src/features/candidates/funnel-report/FunnelReportGrid.css,0-4-0,no,global,high-specificity-or-important
+".funnel-report-grid--edit .react-grid-item:hover > .react-resizable-handle",src/features/candidates/funnel-report/FunnelReportGrid.css,0-4-0,no,global,high-specificity-or-important
+".funnel-report-grid--edit .react-grid-item > .react-resizable-handle.react-resizable-handle-se",src/features/candidates/funnel-report/FunnelReportGrid.css,0-4-0,no,global,high-specificity-or-important
+".funnel-report-grid--edit .react-grid-item > .react-resizable-handle.react-resizable-handle-s",src/features/candidates/funnel-report/FunnelReportGrid.css,0-4-0,no,global,high-specificity-or-important
+".spotlight-modal--light .spotlight-input::placeholder",src/components/spotlight/spotlight.css,0-4-0,no,global,high-specificity-or-important
+".spotlight-modal--light .spotlight-results::-webkit-scrollbar-thumb",src/components/spotlight/spotlight.css,0-4-0,no,global,high-specificity-or-important
+".spotlight-modal--light .spotlight-section::-webkit-scrollbar-thumb",src/components/spotlight/spotlight.css,0-4-0,no,global,high-specificity-or-important
+".spotlight-modal--light .spotlight-skeleton::after",src/components/spotlight/spotlight.css,0-4-0,no,global,high-specificity-or-important
+"input[readonly]:not(:disabled)",src/styles/data-presentation.css,0-3-1,no,global,high-specificity-or-important
+".ui-v2-entity-table-wrap [data-slot="table-header"] .ui-v2-ct-sticky-stage",src/ui-v2.css,0-3-0,no,global,high-specificity-or-important
+".ui-v2-entity-table-wrap [data-slot="table-header"] .ui-v2-ct-sticky-actions",src/ui-v2.css,0-3-0,no,global,high-specificity-or-important
+".ui-v2-entity-table-wrap [data-slot="table-cell"].ui-v2-ct-sticky-stage",src/ui-v2.css,0-3-0,no,global,high-specificity-or-important
+".ui-v2-entity-table-wrap [data-slot="table-cell"].ui-v2-ct-sticky-actions",src/ui-v2.css,0-3-0,no,global,high-specificity-or-important
+".table-page-layout > .ui-table-card .table-container",src/styles/tables.css,0-3-0,no,global,high-specificity-or-important
+".candidates-table .table-root--primary .table__header",src/styles/tables.css,0-3-0,no,global,high-specificity-or-important
+".candidates-table .table-root--primary .table__column",src/styles/tables.css,0-3-0,no,global,high-specificity-or-important
+".entity-data-table .app-data-table__header [role="columnheader"]",src/styles/tables.css,0-3-0,no,global,high-specificity-or-important
+".knowledge-fab-floating .floating-action-panel__trigger[data-open="true"]",src/styles/knowledge.css,0-3-0,no,global,high-specificity-or-important
+":where(.app-ui-root) :focus",src/styles/base.css,0-3-0,no,global,high-specificity-or-important
+":where(.app-ui-root) :focus-visible",src/styles/base.css,0-3-0,no,global,high-specificity-or-important
+"[data-platform-shell].has-open-modal .portal-layer-dropdown",src/styles/base.css,0-3-0,no,global,high-specificity-or-important
+"[data-scrollbar="hidden"]::-webkit-scrollbar",src/styles/base.css,0-3-0,no,global,high-specificity-or-important
+".settings-scroll-area::-webkit-scrollbar",src/styles/base.css,0-3-0,no,global,high-specificity-or-important
+".workspace-shell__workspaceSurface .ui-table .ui-status-badge",src/styles/data-presentation.css,0-3-0,no,global,high-specificity-or-important
+".tabs-bar__scroll::-webkit-scrollbar",src/styles/tabs.css,0-3-0,no,global,high-specificity-or-important
+".user-hover-card-content::-webkit-scrollbar",src/styles/overlays.css,0-3-0,no,global,high-specificity-or-important
+".floating-panel [role="button"]:hover",src/styles/overlays.css,0-3-0,no,global,high-specificity-or-important
+".hide-scrollbar::-webkit-scrollbar",src/styles/overlays.css,0-3-0,no,global,high-specificity-or-important
+".candidate-create-dropdown-shell [cmdk-item] .dropdown-item-title",src/styles/overlays.css,0-3-0,no,global,high-specificity-or-important
+".candidate-create-dropdown-shell [cmdk-item] .dropdown-item-subtitle",src/styles/overlays.css,0-3-0,no,global,high-specificity-or-important
+".record-overlay__right-window::-webkit-scrollbar",src/styles/overlays.css,0-3-0,no,global,high-specificity-or-important
+".classicShell__sidebarDock::before",src/styles/layout-shell.css,0-3-0,no,global,high-specificity-or-important
+".classicShell__content::-webkit-scrollbar",src/styles/layout-shell.css,0-3-0,no,global,high-specificity-or-important
+":root[data-theme="dark"] .glass-scene-tint",src/styles/layout-shell.css,0-3-0,no,global,high-specificity-or-important
+":root[data-theme="dark"] .ui-background-blur",src/styles/layout-shell.css,0-3-0,no,global,high-specificity-or-important
+".workspaceWindowShell__sidebarDock::before",src/styles/layout-shell.css,0-3-0,no,global,high-specificity-or-important
+".app-topbar--workspace-strip .topbar-workspace-brand[data-visible="true"]",src/styles/layout-shell.css,0-3-0,no,global,high-specificity-or-important

@@ -1,0 +1,12 @@
+category,primary_source,secondary_sources,conflict_flag,notes
+colors,src/shared/theme/*,src/index.css|src/ui-v2.css,yes,Multiple token roots
+typography,src/index.css,src/ui-v2.css,yes,base font stacks differ
+spacing,src/shared/theme/*,ad-hoc utility classes,yes,hard-coded spacing exists
+radius,src/shared/theme/*,component-local css,yes,mixed rounded contracts
+shadow,src/ui-v2.css,src/index.css,yes,multiple elevation scales
+tables,src/styles/tables.css,feature css,yes,table systems duplicated
+cards,src/ui-v2.css,component css,yes,variant drift
+forms,src/index.css,feature css,yes,input variants duplicated
+overlays,src/index.css,component inline styles,yes,modal/backdrop drift
+z-index,src/index.css,feature css,yes,no single scale
+layout,src/styles/entries/*,component css,yes,multiple page frame contracts

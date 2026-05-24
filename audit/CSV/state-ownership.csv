@@ -1,0 +1,4 @@
+state_key,owner,mirrors,sync_mechanism,files,conflict_risk,notes
+route path,App/AppRoutes,runtimeNavigation;window.location,popstate+custom events,src/App.jsx|src/shared/navigation/runtimeNavigation.ts,high,Multiple sync pathways
+active company,app state,apiClient context,local state + effects,src/App.jsx|src/lib/apiClient.js,high,mirrored values
+record overlay,EntityRecordOverlay,workspace tabs,callbacks+route coupling,src/app/record-overlay/EntityRecordOverlay.jsx,medium,tight routing coupling

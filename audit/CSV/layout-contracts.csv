@@ -1,0 +1,3 @@
+layout,file,max_width,padding,overflow,height,scroll_owner,route_usage,risk_level,notes
+PlatformShell,src/app/App.tsx,unknown,mixed,mixed,100vh,body,global,high,needs unified contract
+TablePageLayout,src/shared/ui/table/TablePageLayout.tsx,1280,16-24,auto,calc,inner container,list routes,medium,inconsistent wrappers

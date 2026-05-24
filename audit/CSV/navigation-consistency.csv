@@ -1,0 +1,3 @@
+entity,trigger_type,expected_route,actual_route,back_ok,breadcrumb_ok,mismatch,notes
+candidate,row click,/candidates/:id,/candidate/:id,partial,no,yes,route alias drift
+vacancy,global search,/vacancies/:id,/vacancies?id=,partial,no,yes,mixed detail patterns
